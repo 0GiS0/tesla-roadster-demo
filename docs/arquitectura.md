@@ -23,8 +23,8 @@ Vite, React 19, TypeScript, Three.js, React Three Fiber y Drei. Es una página e
 | `src/style.css` | Diseños de escritorio, vertical y horizontal baja, y foco de teclado. |
 | `src/scenario.test.ts` | Pruebas de contacto, continuidad, determinismo, límites, enlaces y apoyos de «Cables». |
 | `src/parkingScene.test.ts` | Pruebas de «Robo de plaza»: contacto, huellas, coche gris y encuadre. |
-| `src/accessibility.test.ts` | Prueba de contraste de las etiquetas secundarias de la línea de tiempo en los modos Original y MEME. |
-| `src/main.test.tsx` | Prueba del botón «Copiar enlace»: icono decorativo y etiqueta sin cambios. |
+| `src/accessibility.test.ts` | Pruebas de contraste del texto secundario: etiquetas de la línea de tiempo, aviso de independencia y resúmenes de las tarjetas MEME. |
+| `src/main.test.tsx` | Pruebas de la interfaz: botón «Copiar enlace» (icono decorativo y etiqueta sin cambios), descripciones emergentes de «Modo MEME» y «Restablecer cámara», y etiquetas de la línea de tiempo por escena. |
 | `model/create_roadster.py` | Geometría original procedural en Blender. |
 | `model/roadster.blend`, `public/models/roadster.glb` | Modelo editable y recurso desplegado. |
 | `model/validate_glb.py` | Validación independiente del GLB (presupuestos y ruedas). |
