@@ -25,6 +25,7 @@ Vite, React 19, TypeScript, Three.js, React Three Fiber y Drei. Es una página e
 | `src/parkingScene.test.ts` | Pruebas de «Robo de plaza»: contacto, huellas, coche gris y encuadre. |
 | `src/accessibility.test.ts` | Pruebas de contraste del texto secundario: etiquetas de la línea de tiempo, aviso de independencia y resúmenes de las tarjetas MEME. |
 | `src/main.test.tsx` | Pruebas de la interfaz: botón «Copiar enlace» (icono decorativo y etiqueta sin cambios), descripciones emergentes de «Modo MEME» y «Restablecer cámara», y etiquetas de la línea de tiempo por escena. |
+| `src/metadata.test.ts` | Pruebas de metadatos sociales de `index.html` y de los iconos y el manifiesto locales bajo la base `/tesla-roadster-demo/`. |
 | `model/create_roadster.py` | Geometría original procedural en Blender. |
 | `model/roadster.blend`, `public/models/roadster.glb` | Modelo editable y recurso desplegado. |
 | `model/validate_glb.py` | Validación independiente del GLB (presupuestos y ruedas). |
