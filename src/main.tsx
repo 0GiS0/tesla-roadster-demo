@@ -92,7 +92,7 @@ function App(){
       <a href={definition.source?.url} target="_blank" rel="noreferrer">{definition.source&&sourceLabel(definition.source)} ↗</a>
      </div>
      <div className="share-control">
-      <button onClick={copyLink}><Icon name="link"/>Copiar enlace</button>
+      <button title="Copiar el enlace a este meme" onClick={copyLink}><Icon name="link"/>Copiar enlace</button>
       <span className="share-status" role="status">{shareMessage}</span>
       {shareFallback&&<input aria-label="Enlace para compartir" readOnly onFocus={e=>e.currentTarget.select()} value={shareUrl}/>}
      </div>

@@ -17,6 +17,13 @@ async function renderAtHash(hash:string){
 }
 
 describe('Share button',()=>{
+ it('renders a descriptive tooltip',async()=>{
+  const markup=await renderAtHash('#meme/bache-volador');
+  const button=markup.match(/<button[^>]*><svg[^>]*>.*?<\/svg>Copiar enlace<\/button>/)?.[0];
+  expect(button).toBeDefined();
+  expect(button).toContain('title="Copiar el enlace a este meme"');
+ });
+
  it('renders a decorative link icon before the unchanged button label',async()=>{
   const markup=await renderAtHash('#meme/bache-volador');
   const button=markup.match(/<button[^>]*>(<svg[^>]*>.*?<\/svg>)Copiar enlace<\/button>/)?.[1];
