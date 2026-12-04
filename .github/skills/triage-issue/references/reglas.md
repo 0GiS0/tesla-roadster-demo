@@ -23,8 +23,9 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
 - 🟢 complexity-low: 1–2 archivos, sin lógica nueva ni 3D ni recursos que generar
   (cambiar solo el favicon, retocar textos).
 - 🟡 complexity-medium: funcionalidad acotada o recursos que generar (iconos, imágenes,
-  manifest); todo 🖼️ meme.
-- 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto.
+  manifest); un meme con una sola entidad animada.
+- 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto, o un meme
+  con varios personajes o vehículos animados que interactúan con física o colisiones.
 
 ### Área
 
@@ -75,3 +76,11 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 ### Añadir un segundo code owner para revisar los cambios de la web (#59)
 - Decisión: ✅ agent-ready · 💡 lights-on
 - Por qué: Define los cambios y criterios de aceptación concretos y comprobables; ser software-factory exige revisión humana, no especificación previa.
+
+### Invitar a descubrir el Modo MEME (#78)
+- Decisión: ✅ agent-ready · 💡 lights-on
+- Por qué: El cambio está acotado y tiene propuesta y criterios concretos; no necesita más especificación.
+
+### Pelotón ciclista (#168)
+- Decisión: ✅ agent-ready · 💡 lights-on · 🔴 complexity-high
+- Por qué: Varios personajes animados con física propia elevan la complejidad; 💬 needs-info era correcto mientras faltaban las confirmaciones obligatorias.
