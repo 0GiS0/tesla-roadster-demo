@@ -9,10 +9,10 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
 
 ## Reglas
 
-- ✅ agent-ready: meme nuevo con descripción e imagen o enlace, fallo reproducible
-  o mejora acotada con criterios concretos. Comprobable al terminar.
+- ✅ agent-ready: meme con descripción y referencia, fallo reproducible o mejora
+  acotada con criterios concretos. Comprobable al terminar.
 - 📐 needs-spec: algo nuevo que no es un meme (sección, diseño, votaciones, cuentas…)
-  sin alcance o criterios suficientemente definidos.
+  sin alcance o criterios definidos.
 - 💬 needs-info: falta la imagen o el enlace, el texto del meme, o qué falla y dónde.
 - 💡 lights-on: cambia lo que ve el público.
 - 🌙 lights-out: solo cambia documentación o inventario (pie de foto, texto alternativo,
@@ -25,7 +25,7 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
 - 🟡 complexity-medium: funcionalidad acotada o recursos que generar (iconos, imágenes,
   manifest); 🖼️ meme sin complejidad alta.
 - 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto o varios
-  personajes o vehículos nuevos animados con física o colisiones entre ellos.
+  personajes o vehículos nuevos animados con física o colisiones mutuas.
 
 ### Área
 
@@ -79,7 +79,7 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 
 ### Invitar a descubrir el Modo MEME (#78)
 - Decisión: ✅ agent-ready · 💡 lights-on
-- Por qué: La propuesta está acotada y tiene criterios concretos, aunque combine varias partes.
+- Por qué: Alcance acotado y criterios concretos, aunque combine varias partes.
 
 ### Pelotón ciclista (#168)
 - Decisión: 🔴 complexity-high
