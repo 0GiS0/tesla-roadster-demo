@@ -11,7 +11,7 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
 
 - ✅ agent-ready: meme descrito con referencia, fallo reproducible o mejora
   acotada con criterios comprobables.
-- 📐 needs-spec: algo nuevo que no es un meme (sección, diseño, votaciones, cuentas…)
+- 📐 needs-spec: novedad no meme (sección, diseño, votaciones, cuentas…)
   sin alcance o criterios definidos.
 - 💬 needs-info: falta la imagen o el enlace, el texto del meme, o qué falla y dónde.
 - 💡 lights-on: cambia lo que ve el público.
@@ -79,7 +79,7 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 
 ### Invitar a descubrir el Modo MEME (#78)
 - Decisión: ✅ agent-ready · 💡 lights-on
-- Por qué: Alcance y criterios concretos, aunque afecte varias partes.
+- Por qué: Alcance y criterios concretos, pese a afectar varias partes.
 
 ### Pelotón ciclista (#168)
 - Decisión: 🔴 complexity-high
