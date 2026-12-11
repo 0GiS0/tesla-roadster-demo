@@ -40,7 +40,7 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 
 - 🖼️ meme: ✅ agent-ready con descripción y referencia; si no, 💬 needs-info.
 - 🐛 bug: ✅ agent-ready si trae pasos y qué debería pasar; si no, 💬 needs-info.
-- ✨ enhancement: 📐 needs-spec salvo alcance acotado y criterios concretos y comprobables.
+- ✨ enhancement: 📐 needs-spec salvo alcance acotado y criterios comprobables.
 - 🏭 software-factory: nunca 🌙 lights-out; siempre 💡 lights-on. Con criterios concretos
   y comprobables, ✅ agent-ready; 📐 needs-spec solo si no se sabe cómo hacerlo.
   Única excepción: los PRs de Dependabot (no son Issues, no pasan por el triaje) que
@@ -77,9 +77,9 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 - Decisión: ✅ agent-ready · 💡 lights-on
 - Por qué: Define los cambios y criterios de aceptación concretos y comprobables; ser software-factory exige revisión humana, no especificación previa.
 
-### Invitar a descubrir el Modo MEME (#78)
+### Descubrir el Modo MEME (#78)
 - Decisión: ✅ agent-ready · 💡 lights-on
-- Por qué: Alcance y criterios concretos, pese a afectar varias partes.
+- Por qué: Alcance acotado y criterios concretos.
 
 ### Pelotón ciclista (#168)
 - Decisión: 🔴 complexity-high
