@@ -24,7 +24,8 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
   (cambiar solo el favicon, retocar textos).
 - 🟡 complexity-medium: funcionalidad acotada o recursos que generar (iconos, imágenes,
   manifest); todo 🖼️ meme.
-- 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto.
+- 🔴 complexity-high: 3D, arquitectura, dependencias, alcance abierto o varios
+  personajes/vehículos MEME con física interactiva.
 
 ### Área
 
@@ -39,7 +40,8 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 
 - 🖼️ meme: ✅ agent-ready con descripción y referencia; si no, 💬 needs-info.
 - 🐛 bug: ✅ agent-ready si trae pasos y qué debería pasar; si no, 💬 needs-info.
-- ✨ enhancement: 📐 needs-spec salvo cambio pequeño, en una parte y comprobable.
+- ✨ enhancement: 📐 needs-spec si falta definir; ✅ agent-ready con criterios concretos,
+  aunque abarque varias partes.
 - 🏭 software-factory: nunca 🌙 lights-out; siempre 💡 lights-on. Con criterios concretos
   y comprobables, ✅ agent-ready; 📐 needs-spec solo si no se sabe cómo hacerlo.
   Única excepción: los PRs de Dependabot (no son Issues, no pasan por el triaje) que
@@ -75,3 +77,11 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 ### Añadir un segundo code owner para revisar los cambios de la web (#59)
 - Decisión: ✅ agent-ready · 💡 lights-on
 - Por qué: Define los cambios y criterios de aceptación concretos y comprobables; ser software-factory exige revisión humana, no especificación previa.
+
+### Modo MEME (#78)
+- Decisión: ✅ agent-ready · 💡 lights-on
+- Por qué: Criterios concretos permiten implementar varias partes.
+
+### Pelotón ciclista (#168)
+- Decisión: ✅ agent-ready · 💡 lights-on · 🔴 complexity-high
+- Por qué: Varios personajes requieren física propia.
