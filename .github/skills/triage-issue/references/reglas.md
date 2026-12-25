@@ -12,7 +12,7 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
 - ✅ agent-ready: meme nuevo con descripción e imagen o enlace; o fallo reproducible.
   Comprobable al terminar.
 - 📐 needs-spec: algo nuevo que no es un meme (sección, diseño, votaciones, cuentas…)
-  o que toca varias partes de la web.
+  o integración indefinida; criterios claros permiten ✅ agent-ready en cambios amplios.
 - 💬 needs-info: falta la imagen o el enlace, el texto del meme, o qué falla y dónde.
 - 💡 lights-on: cambia lo que ve el público.
 - 🌙 lights-out: solo cambia documentación o inventario (pie de foto, texto alternativo,
@@ -24,7 +24,8 @@ escena con imagen, pie de foto y texto alternativo; el inventario los lista.
   (cambiar solo el favicon, retocar textos).
 - 🟡 complexity-medium: funcionalidad acotada o recursos que generar (iconos, imágenes,
   manifest); todo 🖼️ meme.
-- 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto.
+- 🔴 complexity-high: modelo 3D, arquitectura, dependencias, alcance abierto o varios
+  personajes/vehículos animados que interactúan.
 
 ### Área
 
@@ -75,3 +76,11 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 ### Añadir un segundo code owner para revisar los cambios de la web (#59)
 - Decisión: ✅ agent-ready · 💡 lights-on
 - Por qué: Define los cambios y criterios de aceptación concretos y comprobables; ser software-factory exige revisión humana, no especificación previa.
+
+### Invitar a descubrir el Modo MEME (#78)
+- Decisión: ✅ agent-ready · 💡 lights-on
+- Por qué: Criterios claros bastan.
+
+### Pelotón ciclista (#168)
+- Decisión: 🔴 complexity-high · 💬 needs-info
+- Por qué: Ciclistas interactúan; faltaban confirmaciones.
