@@ -78,8 +78,8 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 
 ### Invitar a descubrir el Modo MEME (#78)
 - Decisión: ✅ agent-ready · 💡 lights-on
-- Por qué: La propuesta está acotada y tiene criterios concretos, aunque afecte a varias partes.
+- Por qué: Propuesta acotada con criterios concretos, aunque abarque varias partes.
 
 ### Pelotón ciclista (#168)
 - Decisión: 🔴 complexity-high
-- Por qué: Añade varios personajes animados con caídas e interacción entre ellos, además del vapor.
+- Por qué: Varios ciclistas animados caen e interactúan entre sí, además del vapor.
