@@ -75,3 +75,11 @@ Accesibilidad → ♿ accessibility; Otra → por contenido. 🎨 ux o ♿ acces
 ### Añadir un segundo code owner para revisar los cambios de la web (#59)
 - Decisión: ✅ agent-ready · 💡 lights-on
 - Por qué: Define los cambios y criterios de aceptación concretos y comprobables; ser software-factory exige revisión humana, no especificación previa.
+
+### Invitar a descubrir el Modo MEME (#78)
+- Decisión: ✅ agent-ready · 💡 lights-on
+- Por qué: La propuesta está acotada y tiene criterios concretos, aunque afecte a varias partes.
+
+### Pelotón ciclista (#168)
+- Decisión: 🔴 complexity-high
+- Por qué: Añade varios personajes animados con caídas e interacción entre ellos, además del vapor.
